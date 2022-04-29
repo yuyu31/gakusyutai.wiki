@@ -14,3 +14,7 @@ name.html
 gummy1~2.html
 ### じゃがりこ
 zyagariko1~2.html
+### チョコ
+chocolate1~2.html
+### ラムネ
+ramune.html1~3.html
