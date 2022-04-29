@@ -18,7 +18,7 @@ zyagariko1~2.html
 chocolate1~2.html
 ### ラムネ
 ramune1~3.html
-### 飴。キャンディ
+### 飴・キャンディ
 candy1~4.html
 ### 柿の種
 kakipi.html
