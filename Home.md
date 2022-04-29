@@ -6,7 +6,7 @@ GitHub Pagesはこのyuyu31アカウントにつき一つだけ作成するこ�
 # いちょう祭企画
 お菓子で楽習をする企画。問題をwebページに置くが、QRコードによってのみ入れるようにする。
 学祭が終わったら消すかも？？
-###お菓子全般、その他
+### お菓子全般、その他
 SnackGeneral1~5.html
 ### お菓子の名前
 name.html
@@ -18,3 +18,7 @@ zyagariko1~2.html
 chocolate1~2.html
 ### ラムネ
 ramune.html1~3.html
+### 飴。キャンディ
+candy1~4.html
+### 柿の種
+kakipi.html
